@@ -1,0 +1,127 @@
+[
+  {
+    "question": "What molecular mechanisms explain the adaptive response to chronic low-dose ionizing radiation that reduces subsequent radiation sensitivity in mammalian cells?",
+    "category": "adaptive_response",
+    "keywords": ["adaptive response", "radiation conditioning", "radioresistance", "priming dose"]
+  },
+  {
+    "question": "How do bystander effects propagate through tissue at low radiation doses, and what signaling pathways mediate intercellular communication of radiation damage signals?",
+    "category": "bystander_effects",
+    "keywords": ["bystander effect", "gap junctions", "intercellular signaling", "non-targeted effects"]
+  },
+  {
+    "question": "What role does mitochondrial dysfunction play in low-dose radiation-induced genomic instability, and how does this relate to delayed reproductive death?",
+    "category": "genomic_instability",
+    "keywords": ["mitochondria", "genomic instability", "ROS", "delayed effects"]
+  },
+  {
+    "question": "How does low-dose radiation affect the balance between DNA damage repair fidelity and repair speed, and what are the implications for mutation accumulation?",
+    "category": "dna_repair",
+    "keywords": ["DNA repair", "NHEJ", "homologous recombination", "repair fidelity", "mutagenesis"]
+  },
+  {
+    "question": "What mechanisms explain the observed non-linear dose-response relationships (hormesis) in some low-dose radiation studies, and under what conditions might hormetic effects occur?",
+    "category": "hormesis",
+    "keywords": ["hormesis", "biphasic response", "dose-response", "beneficial effects"]
+  },
+  {
+    "question": "How does chronic low-dose radiation exposure affect the immune system, and what are the implications for cancer surveillance and autoimmune responses?",
+    "category": "immune_modulation",
+    "keywords": ["immune system", "immunosuppression", "immunostimulation", "cancer surveillance"]
+  },
+  {
+    "question": "What is the role of epigenetic modifications in transmitting radiation-induced effects across cell divisions and potentially across generations?",
+    "category": "epigenetics",
+    "keywords": ["epigenetics", "DNA methylation", "histone modification", "transgenerational effects"]
+  },
+  {
+    "question": "How do tissue microenvironment and extracellular matrix composition modulate cellular responses to low-dose radiation?",
+    "category": "microenvironment",
+    "keywords": ["microenvironment", "extracellular matrix", "tissue context", "cell-matrix interactions"]
+  },
+  {
+    "question": "What mechanisms underlie the selective elimination of damaged cells at low radiation doses, and how does this contribute to tissue homeostasis?",
+    "category": "cell_elimination",
+    "keywords": ["apoptosis", "senescence", "selective elimination", "tissue homeostasis", "quality control"]
+  },
+  {
+    "question": "How does the ATM-p53 signaling axis respond differently to low-dose versus high-dose radiation, and what are the functional consequences of these differences?",
+    "category": "signaling",
+    "keywords": ["ATM", "p53", "dose-response", "checkpoint activation", "signaling thresholds"]
+  },
+  {
+    "question": "What role do stem cells and their niches play in the long-term consequences of low-dose radiation exposure?",
+    "category": "stem_cells",
+    "keywords": ["stem cells", "niche", "regeneration", "clonal expansion", "tissue renewal"]
+  },
+  {
+    "question": "How does chronic low-dose radiation affect vascular endothelium and contribute to cardiovascular disease risk?",
+    "category": "cardiovascular",
+    "keywords": ["endothelium", "cardiovascular", "atherosclerosis", "vascular damage"]
+  },
+  {
+    "question": "What mechanisms explain the differential sensitivity of different tissue types to low-dose radiation-induced carcinogenesis?",
+    "category": "tissue_sensitivity",
+    "keywords": ["tissue sensitivity", "organ-specific effects", "carcinogenesis", "susceptibility"]
+  },
+  {
+    "question": "How do DNA damage checkpoints and cell cycle regulation differ in response to low-dose radiation compared to other genotoxic stresses?",
+    "category": "cell_cycle",
+    "keywords": ["cell cycle", "checkpoints", "G1 arrest", "G2 arrest", "checkpoint adaptation"]
+  },
+  {
+    "question": "What is the role of autophagy in cellular responses to low-dose radiation, and how does it interact with apoptotic and senescence pathways?",
+    "category": "autophagy",
+    "keywords": ["autophagy", "cellular stress", "survival mechanisms", "proteostasis"]
+  },
+  {
+    "question": "How do hypoxic conditions modify cellular responses to low-dose radiation, and what are the implications for tumor radiotherapy?",
+    "category": "hypoxia",
+    "keywords": ["hypoxia", "oxygen effect", "HIF", "tumor microenvironment"]
+  },
+  {
+    "question": "What role does oxidative stress play in the biological effects of low-dose radiation, and how do antioxidant systems modulate these effects?",
+    "category": "oxidative_stress",
+    "keywords": ["oxidative stress", "ROS", "antioxidants", "redox signaling"]
+  },
+  {
+    "question": "How does low-dose radiation affect telomere dynamics and cellular aging, and what are the implications for long-term health outcomes?",
+    "category": "telomeres",
+    "keywords": ["telomeres", "telomerase", "cellular aging", "senescence", "replicative lifespan"]
+  },
+  {
+    "question": "What mechanisms explain the radiation-induced abscopal effect, where irradiation of one tumor site affects distant unirradiated tumors?",
+    "category": "abscopal",
+    "keywords": ["abscopal effect", "systemic effects", "immune activation", "distant tumors"]
+  },
+  {
+    "question": "How do individual genetic variations in DNA repair genes affect susceptibility to low-dose radiation effects?",
+    "category": "genetic_susceptibility",
+    "keywords": ["genetic variation", "polymorphisms", "DNA repair genes", "individual susceptibility"]
+  },
+  {
+    "question": "What is the role of inflammatory signaling in mediating the delayed effects of low-dose radiation exposure?",
+    "category": "inflammation",
+    "keywords": ["inflammation", "cytokines", "NF-κB", "chronic inflammation", "delayed effects"]
+  },
+  {
+    "question": "How does low-dose radiation exposure during development affect long-term health outcomes, and what developmental windows are most sensitive?",
+    "category": "developmental",
+    "keywords": ["development", "embryo", "fetal exposure", "critical periods", "developmental defects"]
+  },
+  {
+    "question": "What are the mechanistic bases for the inverse dose-rate effect observed in some radiation biology studies?",
+    "category": "dose_rate",
+    "keywords": ["dose rate", "protracted exposure", "dose-rate effect", "fractionation"]
+  },
+  {
+    "question": "How do radiation quality and linear energy transfer (LET) affect cellular responses at low doses, particularly for different particle types?",
+    "category": "let_effects",
+    "keywords": ["LET", "radiation quality", "particle radiation", "alpha particles", "heavy ions"]
+  },
+  {
+    "question": "What mechanisms explain the synergistic or antagonistic interactions between low-dose radiation and chemical genotoxins?",
+    "category": "combined_exposures",
+    "keywords": ["combined exposures", "synergy", "chemical agents", "interaction effects"]
+  }
+]

@@ -1,0 +1,32 @@
+# Aegis - Calibrated Hypothesis Landscape Configuration
+
+redis:
+  host: "localhost"
+  port: 6379
+  db: 0
+  # key_prefix: ""  # Optional prefix for Redis keys
+
+database:
+  path: "db/aegis.db"
+
+service_registry:
+  service_type: "vllm-inference"
+  heartbeat_timeout: 60  # seconds
+
+experiment:
+  # Number of responses per question per endpoint
+  temperatures: [0.3, 0.7, 1.0]
+  personas: ["mechanistic", "skeptical", "evolutionary", "clinical"]
+  max_retries: 3
+  request_timeout: 120  # seconds
+  batch_size: 10  # concurrent requests per worker
+
+analysis:
+  embedding_model: "all-MiniLM-L6-v2"
+  min_cluster_size: 5
+  calibration_bins: 10
+
+dashboard:
+  refresh_interval: 5  # seconds
+  host: "0.0.0.0"
+  port: 8501
